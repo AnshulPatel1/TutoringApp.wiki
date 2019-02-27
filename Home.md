@@ -1,6 +1,6 @@
 # What you guys need to do to get the App to Run on your local machine: 
 
-## Make sure you have followed the react-native getting started page to install node.js, and configure android studio: https://facebook.github.io/react-native/docs/getting-started.html. 
+### Make sure you have followed the react-native getting started page to install node.js, and configure android studio: https://facebook.github.io/react-native/docs/getting-started.html. 
 
 1. Traverse to a local directory that you want to save this project to. 
 2. mkdir TutoringApp
