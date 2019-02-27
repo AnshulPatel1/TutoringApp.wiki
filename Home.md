@@ -1,4 +1,4 @@
-### What you guys need to do to get the App to Run on your local machine: 
+#What you guys need to do to get the App to Run on your local machine: 
 
 ## Make sure you have followed the react-native getting started page to install node.js, and configure android studio: https://facebook.github.io/react-native/docs/getting-started.html. 
 
