@@ -10,7 +10,7 @@
 6. Start an android emulator from android studio. 
 7. Run "react-native run-android".
 
-## Development Process 
+# Development Process 
 
 1. git checkout master
 2. git pull (This will pull all the new commits the remote master branch has has that your local master branch doesn't have)
